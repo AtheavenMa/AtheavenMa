@@ -4,13 +4,11 @@ Ph.D. Candidate, UW–Madison Computer Sciences | Founder & Maintainer, [OpenSAE
 
 [Website](https://atheavenma.github.io/) · [CV (PDF)](./CV.pdf) · [LinkedIn](https://www.linkedin.com/in/atheaven-ma/) · [Hugging Face](https://huggingface.co/Hunter26666666) · [Email](mailto:hma232@wisc.edu)
 
-I study how learned representations shape model behavior across interventions, combinations, and changing contexts. My work brings together theory, controlled interventions, open-source research infrastructure, and large-scale evaluation in mechanistic interpretability, LLM reasoning, AI safety, and AI for scientific discovery.
-
-My selected publications include [*Spectral-Spatial Interpretation*](https://arxiv.org/abs/2610.21114) (**NeurIPS 2026**), [*SegJointGene*](https://www.biorxiv.org/content/10.64898/2026.01.08.698474v1.full.pdf) (**Bioinformatics 2026**), and [*DeepInfo*](https://proceedings.mlr.press/v162/ma22b.html) (**ICML 2022 Spotlight**).
+[Publications](https://atheavenma.github.io/#papers) · [Experience](https://atheavenma.github.io/#work) · [Skills](https://atheavenma.github.io/#skills) · [Honors and awards](https://atheavenma.github.io/#awards)
 
 At [OpenSAE](https://github.com/OpenSAE), I build open research infrastructure for understanding and evaluating language models, including sparse autoencoder analysis, controlled interventions, and reproducible benchmarks.
 
-**Recent recognition:** NeurIPS 2026 Top Reviewer · ICML 2026 Silver Reviewer
+**Recent recognition:** NeurIPS 2026 Top Reviewer
 
 
 ## Achievements
@@ -63,13 +61,3 @@ At [OpenSAE](https://github.com/OpenSAE), I build open research infrastructure f
 </table>
 
 **Other projects** · 🧭 [SAE Input Localization](https://github.com/OpenSAE/SAE-Input-Localization) · 🎯 [SymSelect](https://github.com/AtheavenMa/SymSelect) · ⏳ [The Limits of Reward Guidance](https://github.com/AtheavenMa/The-Limits-of-Reward-Guidance-under-Finite-Adaptation) · 🔬 [DeepInfo](https://github.com/AtheavenMa/DeepInfo)
-
-<details>
-<summary>Research directions</summary>
-
-- **Faithful representations and mechanistic interpretability.** Test when learned features support faithful explanations, localization, and interventions.
-- **Interpretable AI for scientific discovery.** Connect model predictions to spatial, spectral, and molecular structures.
-- **Compositionality, intervention, and systematic reasoning in LLMs.** Study when components and transformations can be combined, reused, or generalized.
-- **Reliable LLMs and AI safety.** Analyze uncertain preferences, unsupported user-identity assumptions, and privacy risks.
-
-</details>
